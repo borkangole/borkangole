@@ -12,11 +12,15 @@ Aspiring Software / AI Engineer from Iloilo, Philippines. I build web and mobile
 ### About
 
 - 4th year BS Information Systems student at West Visayas State University
-- Software Developer at The Premier Property Group
+- Project Lead & Full-Stack Developer for Parcela, a lot sales system for AAAC Corporation
+- Previously Software Developer at The Premier Property Group (Jul – Oct 2026)
 - Focused on full-stack development, mobile apps, and GIS
 - DOST-SEI Scholar
 
 ### Selected work
+
+**[Parcela](https://github.com/borkangole/Parcela)** — Lot sales system for AAAC Corporation's subdivisions in Iloilo: lot maps traced from survey plans, installment contracts, verified payments, agent commissions, and a phone layout for field agents. Launching December 15, 2026.<br>
+<sub>Next.js · TypeScript · PostgreSQL · Drizzle ORM · Tailwind CSS · Leaflet</sub>
 
 **[LGU - Spatial Decision Support System](https://github.com/borkangole/LGU-SDSS)** — Desktop GIS system any municipality can use by uploading its own boundaries, hazard maps, and CBMS data. Maps social vulnerability, barangay capacity, and household hazard exposure, plus a k-modes household typology. Piloted in San Miguel, Iloilo.<br>
 <sub>React · Flask · Python · GeoPandas · SQLite · Leaflet</sub>
@@ -55,7 +59,7 @@ More on [mhel.site](https://mhel.site/projects.html).
 
 **Tools**<br>
 <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,electron" alt="Git, GitHub, Vercel, VS Code, Electron" height="40"><br>
-<sub>AI tools: Claude · Cursor · ChatGPT</sub>
+<sub>AI tools: Claude · ChatGPT</sub>
 
 ---
 
