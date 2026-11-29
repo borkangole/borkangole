@@ -11,7 +11,7 @@ Aspiring Software / AI Engineer from Iloilo, Philippines. I build web and mobile
 
 ### About
 
-- 4th year BS Information Systems student at West Visayas State University
+- 4th year BS Information Systems student, major in Business Applications Development, at West Visayas State University
 - Project Lead & Full-Stack Developer for Parcela, a lot sales system for AAAC Corporation
 - Previously Software Developer at The Premier Property Group (Jul – Oct 2026)
 - Focused on full-stack development, mobile apps, and GIS
